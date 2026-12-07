@@ -958,6 +958,32 @@ namespace RD_AAOW
 		}
 
 	/// <summary>
+	/// Варианты чтения данных из ФН
+	/// </summary>
+	public enum ReadingVariants
+		{
+		/// <summary>
+		/// Только последняя регистрация
+		/// </summary>
+		OnlyLastRegistration = 0,
+
+		/// <summary>
+		/// Только список регистраций
+		/// </summary>
+		OnlyAllRegistrations = 1,
+
+		/// <summary>
+		/// Все регистрации и документы
+		/// </summary>
+		Everything = 2,
+
+		/// <summary>
+		/// Только последняя регистрация и последний документ
+		/// </summary>
+		OnlyLastRegistrationAndDocument = 3
+		}
+
+	/// <summary>
 	/// Класс описывает результат оценки срока жизни ФН и его применимости
 	/// </summary>
 	public class FNLifeResult

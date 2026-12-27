@@ -55,7 +55,7 @@ namespace RD_AAOW
 
 			if (failure)
 				{
-				RDInterface.MessageBox (RDMessageFlags.Error | RDMessageFlags.CenterText | RDMessageFlags.LockSmallSize,
+				RDInterface.MessageBox (RDMessageFlags.Error | RDMessageFlags.CenterText /*| RDMessageFlags.LockSmallSize*/,
 					"Версия протокола данного приложения (" + ProtocolVersion + ") не совместима с версией библиотеки " +
 					DLLName + (fviVersion.Length != 4 ? "" : " (" + fviVersion[3] + ")") + "." + RDLocale.RNRN +
 					"Выполните повторную развёртку продукта, после чего повторите попытку");
@@ -72,7 +72,7 @@ namespace RD_AAOW
 
 				if (vl < al)
 					{
-					RDInterface.MessageBox (RDMessageFlags.Error | RDMessageFlags.CenterText | RDMessageFlags.LockSmallSize,
+					RDInterface.MessageBox (RDMessageFlags.Error | RDMessageFlags.CenterText /*| RDMessageFlags.LockSmallSize*/,
 						"Версия данного приложения (" + ProgramDescription.AssemblyVersion + ") не совместима с версией библиотеки " +
 						DLLName + " (" + fvi.FileVersion + ")." + RDLocale.RNRN +
 						"Выполните повторную развёртку продукта, после чего повторите попытку");
